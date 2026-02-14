@@ -1,0 +1,191 @@
+:root {
+    --primary: #1a5276;
+    --secondary: #1d8348;
+    --dark: #2c3e50;
+    --light: #ecf0f1;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1611974714851-eb6747135073?auto=format&fit=crop&q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* PROFILE */
+.profile-container {
+    text-align: center;
+    margin-top: -70px;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 6px solid white;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+}
+
+/* MAIN */
+.main-content {
+    max-width: 950px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: var(--primary);
+    margin-bottom: 20px;
+    border-left: 6px solid var(--secondary);
+    padding-left: 15px;
+}
+
+/* GALLERY */
+.art-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.art-item {
+    flex: 1 1 calc(50% - 20px);
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.art-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.art-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* TRADING */
+.chart-box {
+    height: 450px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.edukasi-box {
+    background: #f4f7f6;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* CONTACT */
+#contact p {
+    margin-bottom: 10px;
+}
+/* WHATSAPP BUTTON */
+.wa-button {
+    display: inline-block;
+    margin-top: 15px;
+    background: linear-gradient(45deg, #25D366, #1ebe5d);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+    transition: all 0.3s ease;
+}
+
+.wa-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(37, 211, 102, 0.4);
+}
+/* INSTAGRAM BUTTON */
+.ig-button {
+    display: inline-block;
+    margin-top: 15px;
+    margin-left: 10px;
+    background: linear-gradient(45deg, #833AB4, #FD1D1D, #FCAF45);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 20px rgba(131, 58, 180, 0.3);
+    transition: all 0.3s ease;
+}
+
+.ig-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(131, 58, 180, 0.4);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 40px;
+    font-size: 0.9rem;
+    color: #7f8c8d;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .art-item {
+        flex: 1 1 100%;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahardika Khosy | Creative & Analytical Branding</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>MAHARDIKA KHOSY</h1>
+            <p>Gabungan Kesenian Tradisional & Analisis Ekonomi Modern</p>
+        </div>
+    </header>
+
+    <!-- PROFILE -->
+    <div class="profile-container">
+        <img src="images/ChatGPT Image 14 Feb 2026, 16.03.25.png" alt="Mahardika Khosy" class="profile-img">
+    </div>
+
+    <main class="main-content">
+
+        <!-- ABOUT -->
+        <section id="about">
+            <h2>Tentang Saya</h2>
+            <p>
+                Saya adalah siswa <strong>MA Syi'ar Islam</strong> yang memiliki minat unik.
+                Saya percaya bahwa disiplin dalam <strong>Trading Forex</strong> dan
+                ketelitian dalam <strong>Seni Kaligrafi</strong> adalah dua hal
+                yang saling melengkapi dalam membangun karakter saya.
+            </p>
+            <p>
+                <strong>Misi:</strong> Terus belajar pemrograman (coding)
+                untuk menciptakan solusi digital yang bermanfaat bagi sesama.
+            </p>
+        </section>
+
+        <!-- GALERI -->
+        <section id="art">
+            <h2>Galeri Seni Lukis & Kaligrafi</h2>
+
+            <div class="art-gallery">
+                <div class="art-item">
+                    <img src="images/hh.jpg" alt="Kaligrafi">
+
+                    <p>Seni Kaligrafi Arab</p>
+                </div>
+
+                <div class="art-item">
+                    <img src="images/uu.jfif" alt="Lukisan">
+                    <p>Lukisan Kanvas Abstrak</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRADING -->
+        <section id="trading">
+            <h2>Analisis Forex Real-Time</h2>
+
+            <div class="chart-box" id="tradingview_widget"></div>
+
+            <div class="edukasi-box">
+                <h3>Apa itu Forex?</h3>
+                <p>
+                    Forex (Foreign Exchange) adalah perdagangan mata uang global.
+                    Tujuannya adalah memanfaatkan fluktuasi nilai tukar
+                    untuk meraih profit melalui analisis yang tepat.
+                </p>
+            </div>
+
+            <div class="edukasi-box">
+                <h3>3 Pilar Utama Trading</h3>
+                <ul>
+                    <li><strong>Analisis Teknikal:</strong> Membaca chart dan tren harga.</li>
+                    <li><strong>Fundamental:</strong> Memantau berita ekonomi global.</li>
+                    <li><strong>Psikologi:</strong> Mengelola emosi dan risiko.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <section id="contact">
+    <h2>Kontak</h2>
+    <p>Hubungi saya untuk kolaborasi atau konsultasi trading.</p>
+
+    <a href="https://wa.me/6285708889897?text=Halo%20Mahardika%20Khosy%2C%20saya%20ingin%20bertanya%20tentang%20trading"
+       target="_blank"
+       class="wa-button">
+        💬 Chat via WhatsApp
+    </a>
+    <a href="https://instagram.com/@bahi_gagal" 
+   target="_blank" 
+   class="ig-button">
+   📸 Follow Instagram
+</a>
+            <p>Sekolah: <strong>MA Syi'ar Islam, Rengel - Tuban</strong></p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Mahardika Khosy | Proyek Personal Branding Informatika</p>
+        <p>Tugas Praktik Informatika - Deadline: 12 Februari 2026</p>
+    </footer>
+
+    <!-- TRADINGVIEW SCRIPT -->
+    <script src="https://s3.tradingview.com/tv.js"></script>
+    <script>
+        new TradingView.widget({
+            "autosize": true,
+            "symbol": "FX:EURUSD",
+            "interval": "H4",
+            "timezone": "Asia/Jakarta",
+            "theme": "light",
+            "style": "1",
+            "locale": "id",
+            "toolbar_bg": "#f1f3f6",
+            "enable_publishing": false,
+            "hide_top_toolbar": true,
+            "save_image": false,
+            "container_id": "tradingview_widget"
+        });
+    </script>
+
+</body>
+</html>
